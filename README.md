@@ -1,0 +1,1 @@
+Készíts feladat, mely kiírja a hello world szöveget a weboldalon!
